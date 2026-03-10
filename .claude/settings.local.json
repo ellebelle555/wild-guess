@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(bun run:*)",
+      "Bash(which gh:*)",
+      "Bash(export PATH=\"/opt/homebrew/bin:$PATH\" && gh --version)"
+    ]
+  }
+}
